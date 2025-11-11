@@ -1,0 +1,51 @@
+product_id,product_name,review_text,rating,verified_purchase,review_date,category
+B001,Wireless Bluetooth Headphones,"These headphones are absolutely amazing! The sound quality is crystal clear and the battery lasts for days. Best purchase I've made in a long time.",5,Yes,2024-01-15,Audio
+B002,Smartphone Case,"Terrible product. The case cracked within a week of normal use. Complete waste of money. Would not recommend to anyone.",1,Yes,2024-01-18,Phone Accessories
+B003,USB-C Cable,"It's okay, nothing special. Does what it's supposed to do. The cable charges my phone but feels a bit flimsy.",3,No,2024-01-20,Cables & Adapters
+B004,Laptop Stand,"Excellent build quality and very sturdy. My laptop stays cool and my posture has improved significantly. Highly recommended!",5,Yes,2024-01-22,Computer Accessories
+B005,Smart Watch,"The watch stopped working after 2 months. Customer service was unhelpful. Very disappointed with this purchase.",2,Yes,2024-01-25,Wearables
+B006,Phone Screen Protector,"Easy to install and fits perfectly. Protects the screen well without affecting touch sensitivity.",4,Yes,2024-01-28,Phone Accessories
+B007,Portable Charger,"Good product overall. Charges my devices quickly but it's a bit heavier than I expected.",4,No,2024-02-01,Power & Charging
+B008,Wireless Mouse,"This mouse is a game changer! So smooth and responsive. The ergonomic design is perfect for long work hours.",5,Yes,2024-02-03,Computer Accessories
+B009,HDMI Cable,"Average cable. It works but nothing extraordinary. Price seems a bit high for what you get.",3,Yes,2024-02-05,Cables & Adapters
+B010,Noise Cancelling Earbuds,"Absolutely love these earbuds! The noise cancellation is phenomenal and they're so comfortable. Worth every penny!",5,Yes,2024-02-08,Audio
+B011,Tablet Cover,"Poor quality material. The cover started peeling after just a few days. Don't waste your money.",1,No,2024-02-10,Tablet Accessories
+B012,External Hard Drive,"Reliable storage solution. Fast transfer speeds and plenty of space. Works great for backups.",5,Yes,2024-02-12,Storage
+B013,Webcam,"The image quality is just okay. Good enough for video calls but not great in low light conditions.",3,Yes,2024-02-15,Computer Accessories
+B014,Mechanical Keyboard,"Best keyboard I've ever owned! The typing experience is incredible and the build quality is outstanding.",5,Yes,2024-02-18,Computer Accessories
+B015,Gaming Headset,"Horrible sound quality and very uncomfortable. Hurts my ears after 30 minutes. Returned immediately.",1,Yes,2024-02-20,Audio
+B016,USB Hub,"Does the job adequately. All ports work fine but the plastic feels cheap. Expected better quality.",3,No,2024-02-22,Computer Accessories
+B017,LED Desk Lamp,"Fantastic lamp with adjustable brightness. Perfect for reading and working. Very energy efficient too!",5,Yes,2024-02-25,Lighting
+B018,Laptop Bag,"The stitching came apart within a month. Very poor construction. Definitely not worth the price.",2,Yes,2024-02-28,Computer Accessories
+B019,Bluetooth Speaker,"Great sound quality for the price. Battery life is decent and it's very portable. Happy with this purchase.",4,Yes,2024-03-01,Audio
+B020,Monitor Stand,"Sturdy and well-designed. Helps with desk organization and reduces neck strain. Good value for money.",4,Yes,2024-03-03,Computer Accessories
+B021,Wireless Keyboard,"Works fine but nothing special. Keys feel mushy and the range isn't great. It's just average.",3,No,2024-03-05,Computer Accessories
+B022,Phone Holder,"Cheap plastic that broke on the first day. Absolute garbage. Save your money and buy something else.",1,Yes,2024-03-08,Phone Accessories
+B023,Graphics Tablet,"Amazing for digital art! Pressure sensitivity is excellent and the pen feels natural. Highly recommend!",5,Yes,2024-03-10,Computer Accessories
+B024,Laptop Cooling Pad,"Barely makes any difference to the temperature. The fans are noisy and it's bulky. Not impressed.",2,No,2024-03-12,Computer Accessories
+B025,Office Chair Cushion,"Comfortable enough for short periods. Material is okay but could be better quality for the price.",3,Yes,2024-03-15,Office
+B026,Streaming Microphone,"Professional quality sound! Perfect for podcasts and streaming. Setup was super easy too.",5,Yes,2024-03-18,Audio
+B027,Cable Organizer,"Flimsy and doesn't hold cables well. Falls apart easily. Very disappointing product.",2,Yes,2024-03-20,Office
+B028,Reading Light,"Bright enough for reading without being harsh. Compact and flexible. Does exactly what I needed.",4,No,2024-03-22,Lighting
+B029,Wireless Charger,"Fast charging and sleek design. Works perfectly with my phone. No complaints at all!",5,Yes,2024-03-25,Power & Charging
+B030,Laptop Sleeve,"Just okay protection. Fits my laptop but feels thin. Wouldn't trust it to protect from major impacts.",3,Yes,2024-03-28,Computer Accessories
+B031,Smart Plug,"Love being able to control my devices remotely! Easy setup and works flawlessly with my smart home.",5,Yes,2024-04-01,Smart Home
+B032,Computer Fan,"Extremely loud and barely cools anything. Total waste of money. Returning this junk.",1,No,2024-04-03,Computer Accessories
+B033,Docking Station,"Solid performance with multiple ports. Makes my workspace cleaner and more efficient.",4,Yes,2024-04-05,Computer Accessories
+B034,Stylus Pen,"Works as expected. Not amazing but gets the job done. Decent for basic note-taking.",3,Yes,2024-04-08,Tablet Accessories
+B035,RGB Light Strip,"Incredible lighting effects! Easy to install and the app control is intuitive. Transforms my room!",5,Yes,2024-04-10,Lighting
+B036,Power Strip,"Stopped working after 3 weeks. Several outlets don't work anymore. Very unreliable product.",1,Yes,2024-04-12,Power & Charging
+B037,Tablet Stand,"Sturdy and adjustable angles work great. Good for watching videos and video calls.",4,No,2024-04-15,Tablet Accessories
+B038,Laptop Battery,"Battery life is mediocre. Expected it to last longer based on the description. Somewhat disappointed.",3,Yes,2024-04-18,Computer Accessories
+B039,Ergonomic Mouse Pad,"Excellent wrist support! My wrist pain has reduced significantly. Best mouse pad I've owned.",5,Yes,2024-04-20,Computer Accessories
+B040,Screen Cleaning Kit,"The solution leaves streaks and the cloth is rough. Wouldn't buy again.",2,No,2024-04-22,Computer Accessories
+B041,Wireless Adapter,"Decent connection speed. Works well most of the time but occasionally drops signal.",3,Yes,2024-04-25,Computer Accessories
+B042,Portable SSD,"Super fast and compact! Perfect for transferring large files. Excellent build quality too.",5,Yes,2024-04-28,Storage
+B043,Laptop Fan,"Loud and ineffective. Made my laptop run hotter somehow. Complete disaster.",1,Yes,2024-05-01,Computer Accessories
+B044,Desk Organizer,"Keeps my desk tidy and looks professional. Good quality materials and smart design.",4,Yes,2024-05-03,Office
+B045,VR Headset,"Mind-blowing experience! Graphics are stunning and it's comfortable for long sessions. Absolutely worth it!",5,Yes,2024-05-05,Wearables
+B046,Phone Grip,"Adhesive didn't stick properly. Fell off after one day. Very poor quality.",1,No,2024-05-08,Phone Accessories
+B047,Monitor Privacy Screen,"Reduces glare and adds privacy. Installation was straightforward. Does what it promises.",4,Yes,2024-05-10,Computer Accessories
+B048,Laptop Backpack,"Average quality. Comfortable straps but limited padding. Okay for the price I guess.",3,Yes,2024-05-12,Computer Accessories
+B049,Smart Light Bulb,"Love the color options and scheduling features! Energy efficient and easy to control. Great product!",5,Yes,2024-05-15,Smart Home
+B050,USB Drive,"Corrupted my files twice. Extremely slow transfer speeds. Do not buy this!",1,Yes,2024-05-18,Storage
